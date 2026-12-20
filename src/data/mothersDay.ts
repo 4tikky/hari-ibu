@@ -31,40 +31,40 @@ export const mothersDay: MothersDay = {
     "Ada begitu banyak tempat yang bisa kudatangi.",
     "Namun, selalu ada satu tempat yang paling ingin kutuju.",
     "Tempat yang menyimpan begitu banyak kehangatan.",
-    "Tempat di mana ada Ibu."
+    "Tempat di mana ada Bunda."
   ],
   "waiting": [
     "Untuk seseorang yang selalu membuat rumah terasa seperti rumah.",
     "Ada sebuah hadiah kecil yang sedang menunggu untuk dibuka."
   ],
-  "mainQuote": "Dulu, aku mengira rumah hanyalah sebuah tempat. Semakin dewasa, aku menyadari bahwa rumah adalah Ibu.",
+  "mainQuote": "Dulu, aku mengira rumah hanyalah sebuah tempat. Semakin dewasa, aku menyadari bahwa rumah adalah Bunda.",
   "supportingQuotes": [
     "Kasih sayang tidak selalu hadir melalui kata-kata. Terkadang, ia hadir di atas sepiring makanan.",
-    "Dari sekian banyak hal yang kurindukan tentang rumah, sebagian besarnya adalah Ibu.",
+    "Dari sekian banyak hal yang kurindukan tentang rumah, sebagian besarnya adalah Bunda.",
     "Hal-hal kecil itu ternyata tidak pernah benar-benar kecil.",
-    "Aku menyayangi Ibu, lebih dari yang mampu kuungkapkan dengan kata-kata.",
-    "Matur nuwun sampun dados papan kula mulih, Bu."
+    "Aku menyayangi Bunda, lebih dari yang mampu kuungkapkan dengan kata-kata.",
+    "Matur nuwun sampun dados papan kula mulih, Bunda."
   ],
-  "heroQuote": "Sejauh apa pun aku pergi, selalu ada alasan untuk pulang. Alasan itu adalah Ibu.",
+  "heroQuote": "Sejauh apa pun aku pergi, selalu ada alasan untuk pulang. Alasan itu adalah Bunda.",
   "dedication": "Untuk perempuan yang membuat rumah terasa seperti rumah.",
-  "teaMessage": "Matur nuwun, Bu. Terima kasih karena selalu menyambut kepulanganku dengan caramu sendiri.",
-  "mealQuote": "Seenak apa pun makanan di luar, tetap ada satu rasa yang tidak bisa kugantikan. Masakan Ibu.",
+  "teaMessage": "Matur nuwun, Bunda. Terima kasih karena selalu menyambut kepulanganku dengan caramu sendiri.",
+  "mealQuote": "Seenak apa pun makanan di luar, tetap ada satu rasa yang tidak bisa kugantikan. Masakan Bunda.",
   "table": [
     {
       "title": "Teh hangat",
-      "text": "Setiap kali aku pulang, teh hangat buatan Ibu selalu menjadi salah satu sambutan yang paling aku nantikan."
+      "text": "Setiap kali aku pulang, teh hangat buatan Bunda selalu menjadi salah satu sambutan yang paling aku nantikan."
     },
     {
       "title": "Kopi",
-      "text": "Aku rindu pagi-pagi di rumah, ketika Ibu terkadang sudah menyiapkan kopi bahkan sebelum aku memintanya."
+      "text": "Aku rindu pagi-pagi di rumah, ketika Bunda terkadang sudah menyiapkan kopi bahkan sebelum aku memintanya."
     },
     {
-      "title": "Masakan Ibu",
-      "text": "Tidak ada makanan yang bisa menggantikan rasa masakan Ibu."
+      "title": "Masakan Bunda",
+      "text": "Tidak ada makanan yang bisa menggantikan rasa masakan Bunda."
     },
     {
       "title": "Gorengan",
-      "text": "Aku rindu ketika Ibu tiba-tiba membuat gorengan atau camilan untuk kami, tanpa harus menunggu hari istimewa."
+      "text": "Aku rindu ketika Bunda tiba-tiba membuat gorengan atau camilan untuk kami, tanpa harus menunggu hari istimewa."
     },
     {
       "title": "Panci masak",
@@ -72,7 +72,7 @@ export const mothersDay: MothersDay = {
     },
     {
       "title": "Buku resep",
-      "text": "Kalau suatu hari nanti aku belajar membuat masakan Ibu, aku berharap aku juga bisa menyajikannya dengan kasih sayang yang sama."
+      "text": "Kalau suatu hari nanti aku belajar membuat masakan Bunda, aku berharap aku juga bisa menyajikannya dengan kasih sayang yang sama."
     },
     {
       "title": "Jendela rumah",
@@ -80,13 +80,13 @@ export const mothersDay: MothersDay = {
     },
     {
       "title": "Miniatur rumah",
-      "text": "Sejauh apa pun aku pergi, selalu ada satu tempat yang membuatku ingin kembali. Tempat di mana ada Ibu."
+      "text": "Sejauh apa pun aku pergi, selalu ada satu tempat yang membuatku ingin kembali. Tempat di mana ada Bunda."
     }
   ],
   "dictionary": [
     {
       "title": "Kok ora ndang mangan?",
-      "text": "Ibu ingin memastikan anaknya tidak kelaparan."
+      "text": "Bunda ingin memastikan anaknya tidak kelaparan."
     },
     {
       "title": "Membuatkan teh hangat setiap kali aku pulang.",
@@ -94,112 +94,112 @@ export const mothersDay: MothersDay = {
     },
     {
       "title": "Tiba-tiba membuat camilan untuk anak-anaknya.",
-      "text": "Ibu memikirkan kami bahkan ketika kami tidak meminta apa-apa."
+      "text": "Bunda memikirkan kami bahkan ketika kami tidak meminta apa-apa."
     },
     {
-      "title": "Ibu sudah menyiapkan makanan ketika aku bangun tidur.",
-      "text": "Sebelum aku memikirkan kebutuhanku sendiri, Ibu sudah lebih dahulu memikirkannya."
+      "title": "Bunda sudah menyiapkan makanan ketika aku bangun tidur.",
+      "text": "Sebelum aku memikirkan kebutuhanku sendiri, Bunda sudah lebih dahulu memikirkannya."
     }
   ],
-  "dictionaryNote": "Mungkin nada bicara Ibu terkadang terdengar galak. Tapi semakin dewasa, aku semakin memahami kasih sayang di baliknya.",
+  "dictionaryNote": "Mungkin nada bicara Bunda terkadang terdengar galak. Tapi semakin dewasa, aku semakin memahami kasih sayang di baliknya.",
   "quranPrayer": [
-    "Semoga setiap ayat yang Ibu ajarkan menjadi amal jariyah yang terus mengalir.",
-    "Mugi saben ilmu ingkang Ibu wulangaken dados amal jariyah ingkang tansah mili."
+    "Semoga setiap ayat yang Bunda ajarkan menjadi amal jariyah yang terus mengalir.",
+    "Mugi saben ilmu ingkang Bunda wulangaken dados amal jariyah ingkang tansah mili."
   ],
   "travelQuote": "Ternyata, menjadi dewasa juga berarti belajar merindukan hal-hal yang dahulu selalu tersedia.",
   "smallLetters": [
     {
       "title": "Terima Kasih",
-      "text": "Terima kasih untuk setiap makanan, setiap teh hangat, setiap camilan, dan setiap perhatian kecil yang mungkin sering lupa aku syukuri.\nMatur nuwun sanget, Bu."
+      "text": "Terima kasih untuk setiap makanan, setiap teh hangat, setiap camilan, dan setiap perhatian kecil yang mungkin sering lupa aku syukuri.\nMatur nuwun sanget, Bunda."
     },
     {
       "title": "Maaf",
-      "text": "Maaf kalau aku masih jarang memberi kabar, jarang bercerita, atau belum pandai mengungkapkan rasa sayangku kepada Ibu.\nNyuwun pangapunten, Bu."
+      "text": "Maaf kalau aku masih jarang memberi kabar, jarang bercerita, atau belum pandai mengungkapkan rasa sayangku kepada Bunda.\nNyuwun pangapunten, Bunda."
     },
     {
       "title": "Aku Bangga",
-      "text": "Aku bangga menjadi anak Ibu. Aku bangga dengan semua kebaikan yang Ibu lakukan untuk keluarga dan orang-orang di sekitar Ibu."
+      "text": "Aku bangga menjadi anak Bunda. Aku bangga dengan semua kebaikan yang Bunda lakukan untuk keluarga dan orang-orang di sekitar Bunda."
     },
     {
       "title": "Aku Rindu",
-      "text": "Ketika jauh dari rumah, ada begitu banyak hal sederhana yang aku rindukan. Dan sebagian besar dari hal-hal itu adalah tentang Ibu."
+      "text": "Ketika jauh dari rumah, ada begitu banyak hal sederhana yang aku rindukan. Dan sebagian besar dari hal-hal itu adalah tentang Bunda."
     },
     {
-      "title": "Aku Sayang Ibu",
-      "text": "Aku mungkin jarang mengatakannya. Tapi aku sangat menyayangi Ibu, lebih dari yang mampu kuungkapkan dengan kata-kata."
+      "title": "Aku Sayang Bunda",
+      "text": "Aku mungkin jarang mengatakannya. Tapi aku sangat menyayangi Bunda, lebih dari yang mampu kuungkapkan dengan kata-kata."
     }
   ],
   "prayers": [
     {
       "title": "Kesehatan",
-      "text": "Semoga Allah selalu memberikan Ibu kesehatan dan kekuatan dalam menjalani setiap hari."
+      "text": "Semoga Allah selalu memberikan Bunda kesehatan dan kekuatan dalam menjalani setiap hari."
     },
     {
       "title": "Keberkahan",
-      "text": "Semoga setiap hari dalam kehidupan Ibu dipenuhi keberkahan dan kebaikan."
+      "text": "Semoga setiap hari dalam kehidupan Bunda dipenuhi keberkahan dan kebaikan."
     },
     {
       "title": "Kebahagiaan",
-      "text": "Semoga Ibu selalu memiliki banyak alasan untuk tersenyum dan menikmati kehidupan."
+      "text": "Semoga Bunda selalu memiliki banyak alasan untuk tersenyum dan menikmati kehidupan."
     },
     {
       "title": "Ketenangan Hati",
-      "text": "Semoga Allah senantiasa memberikan ketenangan hati dan menjauhkan Ibu dari segala kesedihan serta kegelisahan."
+      "text": "Semoga Allah senantiasa memberikan ketenangan hati dan menjauhkan Bunda dari segala kesedihan serta kegelisahan."
     },
     {
       "title": "Amal Jariyah",
-      "text": "Semoga setiap ilmu, perhatian, dan kebaikan yang Ibu bagikan menjadi pahala yang terus mengalir."
+      "text": "Semoga setiap ilmu, perhatian, dan kebaikan yang Bunda bagikan menjadi pahala yang terus mengalir."
     },
     {
       "title": "Surga",
-      "text": "Semoga Allah senantiasa menjaga Ibu dan mempertemukan kita kembali di surga-Nya."
+      "text": "Semoga Allah senantiasa menjaga Bunda dan mempertemukan kita kembali di surga-Nya."
     }
   ],
   "bouquetNote": [
-    "Untuk Ibu, dengan seluruh doa dan kasih sayangku.",
-    "Mugi Ibu tansah pinaringan kasarasan, kabagyan, lan keberkahan."
+    "Untuk Bunda, dengan seluruh doa dan kasih sayangku.",
+    "Mugi Bunda tansah pinaringan kasarasan, kabagyan, lan keberkahan."
   ],
   "letter": [
-    "Untuk Ibu tersayang,",
-    "Aku mungkin bukan anak yang pandai bercerita kepada Ibu. Bukan anak yang sering mengirim pesan, menelepon, atau menceritakan segala hal yang terjadi dalam hidupku.",
+    "Untuk Bunda tersayang,",
+    "Aku mungkin bukan anak yang pandai bercerita kepada Bunda. Bukan anak yang sering mengirim pesan, menelepon, atau menceritakan segala hal yang terjadi dalam hidupku.",
     "Aku juga bukan anak yang pandai mengungkapkan rasa sayang secara langsung.",
-    "Tapi bukan berarti aku tidak sangat menyayangi Ibu.",
+    "Tapi bukan berarti aku tidak sangat menyayangi Bunda.",
     "Sejak merantau, ada banyak hal sederhana yang ternyata sangat aku rindukan.",
     "Aku rindu bangun tidur tanpa harus memikirkan mau makan apa.",
-    "Aku rindu masakan Ibu.",
+    "Aku rindu masakan Bunda.",
     "Aku rindu kopi dan teh di pagi hari.",
     "Aku rindu gorengan dan camilan yang tiba-tiba sudah tersedia di rumah.",
-    "Aku bahkan rindu omelan Ibu yang menyuruhku segera makan.",
+    "Aku bahkan rindu omelan Bunda yang menyuruhku segera makan.",
     "Dulu, semua itu terasa begitu biasa. Sekarang, aku menyadari bahwa di balik setiap makanan yang tersedia, ada seseorang yang sudah lebih dulu memikirkan kebutuhan kami.",
     "Di balik setiap omelan, ada kekhawatiran.",
     "Di balik setiap gelas teh hangat, ada kasih sayang yang mungkin tidak pernah diucapkan.",
-    "Dan aku rasa, begitulah cara Ibu menunjukkan kasih sayang kepada kami.",
-    "Ibu, aku juga bangga melihat bagaimana Ibu menjalani hari-hari Ibu.",
+    "Dan aku rasa, begitulah cara Bunda menunjukkan kasih sayang kepada kami.",
+    "Bunda, aku juga bangga melihat bagaimana Bunda menjalani hari-hari Bunda.",
     "Mengurus rumah, merawat kami, dan setiap sore mengajarkan Al-Qur'an kepada anak-anak yang datang untuk belajar.",
-    "Ada begitu banyak kebaikan yang Ibu lakukan dalam keseharian, meskipun mungkin tidak semuanya mendapatkan ucapan terima kasih.",
+    "Ada begitu banyak kebaikan yang Bunda lakukan dalam keseharian, meskipun mungkin tidak semuanya mendapatkan ucapan terima kasih.",
     "Semakin dewasa, aku semakin menyadari bahwa rumah bukan hanya sebuah bangunan.",
-    "Rumah adalah tempat aku bisa bangun tidur dan menemukan masakan Ibu.",
-    "Tempat aku bisa mendengar suara Ibu.",
+    "Rumah adalah tempat aku bisa bangun tidur dan menemukan masakan Bunda.",
+    "Tempat aku bisa mendengar suara Bunda.",
     "Tempat aku disambut dengan segelas teh hangat setelah perjalanan pulang.",
     "Tempat aku bisa kembali menjadi seorang anak, meskipun di luar sana aku sedang belajar menjadi dewasa.",
-    "Matur nuwun sanget, Bu.",
+    "Matur nuwun sanget, Bunda.",
     "Terima kasih untuk segala hal kecil yang ternyata tidak pernah benar-benar kecil.",
-    "Nyuwun pangapunten, Bu, kalau selama ini aku masih belum pandai mengungkapkan rasa sayangku.",
-    "Semoga Allah selalu memberikan Ibu kesehatan, umur yang berkah, hati yang tenang, dan kebahagiaan yang tidak pernah habis.",
-    "Aku berharap suatu hari nanti aku bisa memberikan kepada Ibu lebih banyak kebahagiaan daripada yang selama ini bisa kuberikan.",
-    "Sejauh apa pun aku pergi, setinggi apa pun nanti aku melangkah, aku akan selalu menjadi anak perempuan Ibu yang ingin pulang ke rumah.",
-    "Selamat Hari Ibu.",
-    "Mugi Ibu tansah pinaringan kasarasan lan kabagyan.",
-    "Aku sayang Ibu. Selalu.",
+    "Nyuwun pangapunten, Bunda, kalau selama ini aku masih belum pandai mengungkapkan rasa sayangku.",
+    "Semoga Allah selalu memberikan Bunda kesehatan, umur yang berkah, hati yang tenang, dan kebahagiaan yang tidak pernah habis.",
+    "Aku berharap suatu hari nanti aku bisa memberikan kepada Bunda lebih banyak kebahagiaan daripada yang selama ini bisa kuberikan.",
+    "Sejauh apa pun aku pergi, setinggi apa pun nanti aku melangkah, aku akan selalu menjadi anak perempuan Bunda yang ingin pulang ke rumah.",
+    "Selamat Hari Bunda.",
+    "Mugi Bunda tansah pinaringan kasarasan lan kabagyan.",
+    "Aku sayang Bunda. Selalu.",
     "Dengan seluruh kasih sayang,",
     "Anak perempuanmu yang mungkin jarang bilang sayang, tetapi selalu merindukan rumah."
   ],
   "endingLines": ["Rumahku.", "Tempat pulangku.", "Kasih sayangku yang tidak tergantikan."],
   "endingPrayer": [
-    "Semoga Allah selalu menjaga Ibu, sebagaimana Ibu selalu menjaga kami.",
-    "Matur nuwun sanget, Bu. Aku sayang Ibu."
+    "Semoga Allah selalu menjaga Bunda, sebagaimana Bunda selalu menjaga kami.",
+    "Matur nuwun sanget, Bunda. Aku sayang Bunda."
   ],
-  "finalNote": "Aku mungkin tidak selalu mengatakan betapa aku menyayangi Ibu. Namun, setiap kali aku merindukan rumah, aku menyadari bahwa yang sebenarnya sedang kurindukan adalah Ibu.",
+  "finalNote": "Aku mungkin tidak selalu mengatakan betapa aku menyayangi Bunda. Namun, setiap kali aku merindukan rumah, aku menyadari bahwa yang sebenarnya sedang kurindukan adalah Bunda.",
   "chapters": {
     "beranda": {
       "title": "Rumah yang Selalu Kurindukan",
@@ -207,15 +207,15 @@ export const mothersDay: MothersDay = {
         "Dulu, aku mengira rumah hanyalah tempat untuk kembali setelah pergi.",
         "Namun, semakin dewasa dan semakin sering jauh dari rumah, aku menyadari bahwa yang sebenarnya aku rindukan bukan hanya tempatnya.",
         "Aku merindukan seseorang yang ada di dalamnya.",
-        "Ibu."
+        "Bunda."
       ]
     },
     "kehangatan": {
       "title": "Kasih Sayang yang Disajikan Hangat",
       "paragraphs": [
         "Setiap kali aku pulang, ada satu hal sederhana yang hampir selalu menyambutku.",
-        "Segelas teh hangat buatan Ibu.",
-        "Mungkin bagi Ibu, itu hanya teh biasa. Sesuatu yang dibuat tanpa perlu alasan khusus.",
+        "Segelas teh hangat buatan Bunda.",
+        "Mungkin bagi Bunda, itu hanya teh biasa. Sesuatu yang dibuat tanpa perlu alasan khusus.",
         "Tapi bagiku, segelas teh itu adalah salah satu rasa paling hangat dari sebuah kepulangan.",
         "Rasanya seperti diberi tahu bahwa aku sudah sampai di rumah."
       ]
@@ -226,7 +226,7 @@ export const mothersDay: MothersDay = {
         "Di perantauan, ada satu pertanyaan sederhana yang hampir selalu harus kupikirkan setiap hari.",
         "Hari ini makan apa, ya?",
         "Kadang aku harus mencari makanan sendiri, memilih mau makan apa, dan memikirkan semuanya sendiri.",
-        "Tapi ketika di rumah, aku bisa bangun tidur dan menemukan makanan yang sudah Ibu siapkan.",
+        "Tapi ketika di rumah, aku bisa bangun tidur dan menemukan makanan yang sudah Bunda siapkan.",
         "Ada teh. Ada kopi. Kadang ada gorengan atau camilan yang tiba-tiba dibuatkan.",
         "Dulu, semua itu terasa biasa.",
         "Sekarang, justru hal-hal itulah yang paling aku rindukan."
@@ -237,7 +237,7 @@ export const mothersDay: MothersDay = {
       "paragraphs": []
     },
     "kamus": {
-      "title": "Begitulah Cara Ibu Bilang Sayang",
+      "title": "Begitulah Cara Bunda Bilang Sayang",
       "paragraphs": []
     },
     "resep": {
@@ -247,11 +247,11 @@ export const mothersDay: MothersDay = {
     "mengaji": {
       "title": "Rumah yang Juga Menjadi Tempat Belajar Kebaikan",
       "paragraphs": [
-        "Di rumah, Ibu menjalani begitu banyak peran.",
-        "Ibu merawat rumah, menyiapkan kebutuhan keluarga, dan menemani anak-anak Ibu tumbuh.",
-        "Setiap sore, bersama Ayah, Ibu juga mengajarkan Al-Qur'an kepada anak-anak yang datang ke rumah untuk belajar.",
+        "Di rumah, Bunda menjalani begitu banyak peran.",
+        "Bunda merawat rumah, menyiapkan kebutuhan keluarga, dan menemani anak-anak Bunda tumbuh.",
+        "Setiap sore, bersama Ayah, Bunda juga mengajarkan Al-Qur'an kepada anak-anak yang datang ke rumah untuk belajar.",
         "Rumah kami bukan hanya menjadi tempat kami tumbuh, tetapi juga tempat anak-anak lain belajar mengenal dan membaca Al-Qur'an.",
-        "Aku bangga kepada Ibu, bukan hanya karena segala hal yang Ibu lakukan untuk kami, tetapi juga karena kebaikan yang Ibu bagikan kepada orang lain."
+        "Aku bangga kepada Bunda, bukan hanya karena segala hal yang Bunda lakukan untuk kami, tetapi juga karena kebaikan yang Bunda bagikan kepada orang lain."
       ]
     },
     "rantau": {
@@ -260,24 +260,24 @@ export const mothersDay: MothersDay = {
         "Aku biasanya pulang sekitar sebulan sekali.",
         "Selama jauh dari rumah, aku belajar mengurus banyak hal sendiri.",
         "Aku belajar menentukan apa yang akan kumakan, menyiapkan kebutuhanku sendiri, dan menjalani hari-hariku jauh dari keluarga.",
-        "Aku juga bukan anak yang sering mengirim pesan atau menelepon Ibu.",
+        "Aku juga bukan anak yang sering mengirim pesan atau menelepon Bunda.",
         "Kadang kami hanya bercerita tentang keseharian ketika aku sedang pulang.",
         "Tapi semakin lama aku menjalani kehidupan di perantauan, semakin aku menyadari bahwa ada banyak hal tentang rumah yang selalu ikut kurindukan.",
-        "Masakan Ibu.",
-        "Suara Ibu.",
+        "Masakan Bunda.",
+        "Suara Bunda.",
         "Teh hangat.",
-        "Bahkan omelan Ibu."
+        "Bahkan omelan Bunda."
       ]
     },
     "kenangan": {
       "title": "Hal-Hal Kecil yang Ternyata Tidak Kecil",
       "paragraphs": [
-        "Aku tidak punya satu kenangan luar biasa untuk menceritakan betapa berartinya Ibu.",
-        "Karena bagiku, semua hal sederhana bersama Ibu adalah kenangan."
+        "Aku tidak punya satu kenangan luar biasa untuk menceritakan betapa berartinya Bunda.",
+        "Karena bagiku, semua hal sederhana bersama Bunda adalah kenangan."
       ]
     },
     "surat-kecil": {
-      "title": "Ada Banyak Hal yang Ingin Kukatakan, Bu",
+      "title": "Ada Banyak Hal yang Ingin Kukatakan, Bunda",
       "paragraphs": []
     },
     "doa": {
@@ -285,23 +285,23 @@ export const mothersDay: MothersDay = {
       "paragraphs": []
     },
     "surat": {
-      "title": "Surat untuk Ibu",
+      "title": "Surat untuk Bunda",
       "paragraphs": []
     },
     "video": {
       "title": "Kalau Selama Ini Aku Jarang Mengatakannya...",
       "paragraphs": [
         "Aku mungkin tidak selalu pandai menyampaikan perasaanku.",
-        "Tapi aku berharap, melalui hadiah kecil ini, Ibu tahu betapa aku menyayangi Ibu."
+        "Tapi aku berharap, melalui hadiah kecil ini, Bunda tahu betapa aku menyayangi Bunda."
       ]
     },
     "penutup": {
-      "title": "Selamat Hari Ibu",
+      "title": "Selamat Hari Bunda",
       "paragraphs": [
         "Berapa pun usiaku nanti.",
         "Sejauh apa pun aku pergi.",
         "Sebanyak apa pun tempat yang pernah kusebut rumah.",
-        "Aku akan selalu ingin pulang kepada Ibu."
+        "Aku akan selalu ingin pulang kepada Bunda."
       ]
     }
   },
@@ -318,7 +318,7 @@ export const mothersDay: MothersDay = {
       "title": "Di Rumah",
       "items": [
         "Bangun tidur, makanan sudah tersedia.",
-        "Teh dan kopi buatan Ibu.",
+        "Teh dan kopi buatan Bunda.",
         "Camilan yang dibuat tanpa perlu diminta."
       ]
     }
@@ -327,46 +327,46 @@ export const mothersDay: MothersDay = {
     {
       "title": "[Nama masakan favorit]",
       "ingredients": [
-        "[Bahan-bahan asli dari Ibu]"
+        "[Bahan-bahan asli dari Bunda]"
       ],
-      "method": "[Cara membuat menurut Ibu]",
-      "note": "[Catatan dari Ibu]",
+      "method": "[Cara membuat menurut Bunda]",
+      "note": "[Catatan dari Bunda]",
       "story": "[Cerita tentang masakan ini]"
     },
     {
       "title": "[Nama camilan favorit]",
       "ingredients": [
-        "[Bahan-bahan asli dari Ibu]"
+        "[Bahan-bahan asli dari Bunda]"
       ],
-      "method": "[Cara membuat menurut Ibu]",
-      "note": "[Catatan dari Ibu]",
+      "method": "[Cara membuat menurut Bunda]",
+      "note": "[Catatan dari Bunda]",
       "story": "[Cerita tentang masakan ini]"
     },
     {
-      "title": "[Nama gorengan buatan Ibu]",
+      "title": "[Nama gorengan buatan Bunda]",
       "ingredients": [
-        "[Bahan-bahan asli dari Ibu]"
+        "[Bahan-bahan asli dari Bunda]"
       ],
-      "method": "[Cara membuat menurut Ibu]",
-      "note": "[Catatan dari Ibu]",
+      "method": "[Cara membuat menurut Bunda]",
+      "note": "[Catatan dari Bunda]",
       "story": "[Cerita tentang masakan ini]"
     },
     {
-      "title": "Teh buatan Ibu",
+      "title": "Teh buatan Bunda",
       "ingredients": [
-        "[Bahan-bahan asli dari Ibu]"
+        "[Bahan-bahan asli dari Bunda]"
       ],
-      "method": "[Cara membuat menurut Ibu]",
-      "note": "[Catatan dari Ibu]",
+      "method": "[Cara membuat menurut Bunda]",
+      "note": "[Catatan dari Bunda]",
       "story": "[Cerita tentang masakan ini]"
     },
     {
       "title": "[Nama resep keluarga]",
       "ingredients": [
-        "[Bahan-bahan asli dari Ibu]"
+        "[Bahan-bahan asli dari Bunda]"
       ],
-      "method": "[Cara membuat menurut Ibu]",
-      "note": "[Catatan dari Ibu]",
+      "method": "[Cara membuat menurut Bunda]",
+      "note": "[Catatan dari Bunda]",
       "story": "[Cerita tentang masakan ini]"
     },
     {
@@ -379,7 +379,7 @@ export const mothersDay: MothersDay = {
         "Kasih sayang dalam berbagai bentuknya."
       ],
       "method": "Sajikan dengan ketulusan, setiap hari.",
-      "note": "Dibuat dengan kasih sayang oleh Ibu."
+      "note": "Dibuat dengan kasih sayang oleh Bunda."
     }
   ],
   "gallery": [],
@@ -415,8 +415,8 @@ export const mothersDay: MothersDay = {
     "dictionary": "Karena tidak semua kasih sayang disampaikan dengan kata 'sayang'.",
     "recipe": "Ada resep yang ditulis di atas kertas. Ada juga rasa yang tersimpan dalam ingatan.",
     "small": "Meski jarang terucap, bukan berarti perasaan itu tidak ada.",
-    "garden": "Petiklah bunga-bunga ini, Bu. Ada satu doa untuk Ibu di setiap bunganya.",
-    "tableDone": "Ternyata, kasih sayang Ibu selama ini ada di setiap sudut rumah.",
+    "garden": "Petiklah bunga-bunga ini, Bunda. Ada satu doa untuk Bunda di setiap bunganya.",
+    "tableDone": "Ternyata, kasih sayang Bunda selama ini ada di setiap sudut rumah.",
     "lettersDone": "Ada perasaan yang jarang terucap, tetapi tidak pernah berkurang."
   }
 }

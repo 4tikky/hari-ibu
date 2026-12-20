@@ -1,6 +1,6 @@
 # Rumah yang Selalu Kurindukan
 
-Hadiah Hari Ibu dari seorang anak perempuan yang sedang merantau. Situs ini berjalan sebagai halaman statis tanpa backend, basis data, pendaftaran, atau pelacak.
+Hadiah Hari Bunda dari seorang anak perempuan yang sedang merantau. Situs ini berjalan sebagai halaman statis tanpa backend, basis data, pendaftaran, atau pelacak.
 
 ## Menjalankan situs
 

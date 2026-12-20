@@ -57,8 +57,8 @@ export async function saveImage(kind: 'kartu' | 'buket', selected: number[] = []
     ctx.lineTo(560, 746)
     ctx.stroke()
   }
-  line(kind === 'buket' ? 'Sebuket Doa untuk Ibu' : 'Selamat Hari Ibu', 915, 75)
-  line(data.motherName ? 'Untuk ' + data.motherName : 'Untuk Ibu tersayang', 1010, 46)
+  line(kind === 'buket' ? 'Sebuket Doa untuk Bunda' : 'Selamat Hari Bunda', 915, 75)
+  line(data.motherName ? 'Untuk ' + data.motherName : 'Untuk Bunda tersayang', 1010, 46)
   line(kind === 'buket' ? 'Dengan seluruh doa dan kasih sayangku.' : data.title, 1100, 42)
   line(dateLabel, 1225, 36, '#795244')
   line(data.daughterName ? 'Dari ' + data.daughterName : 'Dari anak perempuanmu', 1310, 36)
@@ -67,7 +67,7 @@ export async function saveImage(kind: 'kartu' | 'buket', selected: number[] = []
   const url = URL.createObjectURL(blob)
   const link = document.createElement('a')
   link.href = url
-  link.download = kind === 'buket' ? 'buket-doa-untuk-ibu.png' : 'kartu-hari-ibu.png'
+  link.download = kind === 'buket' ? 'buket-doa-untuk-bunda.png' : 'kartu-hari-bunda.png'
   link.click()
   window.setTimeout(() => URL.revokeObjectURL(url), 30000)
 }
@@ -85,7 +85,7 @@ export async function saveLetter() {
   page()
   pdf.setFont('times','bold')
   pdf.setFontSize(27)
-  pdf.text('Surat untuk Ibu', 105, 33, {align:'center'})
+  pdf.text('Surat untuk Bunda', 105, 33, {align:'center'})
   pdf.setFont('times','normal')
   pdf.setFontSize(12)
   pdf.text(dateLabel, 105, 44, {align:'center'})
@@ -102,5 +102,5 @@ export async function saveLetter() {
     }
     y += 3.2
   }
-  pdf.save('surat-untuk-ibu.pdf')
+  pdf.save('surat-untuk-bunda.pdf')
 }

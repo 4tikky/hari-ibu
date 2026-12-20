@@ -15,7 +15,7 @@ export default defineConfig({
   plugins: [
     tailwind(),
     {
-      name: 'metadata-hari-ibu',
+      name: 'metadata-hari-bunda',
       transformIndexHtml(html) {
         return html
           .replace('<title>Rumah yang Selalu Kurindukan</title>', '<title>' + escapeHtml(data.title) + '</title>')

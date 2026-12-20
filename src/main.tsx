@@ -15,8 +15,8 @@ import { dateLabel, eventDate, saveImage, saveLetter } from './exports'
 import './styles.css'
 
 const nav = [
-  ['beranda','Beranda'], ['kehangatan','Kehangatan Rumah'], ['masakan','Masakan Ibu'],
-  ['resep','Buku Resep'], ['kenangan','Kenangan'], ['doa','Doa untuk Ibu'], ['surat','Surat untuk Ibu'],
+  ['beranda','Beranda'], ['kehangatan','Kehangatan Rumah'], ['masakan','Masakan Bunda'],
+  ['resep','Buku Resep'], ['kenangan','Kenangan'], ['doa','Doa untuk Bunda'], ['surat','Surat untuk Bunda'],
 ]
 const tableIcons = [Coffee, Coffee, Utensils, Utensils, CookingPot, BookOpen, PanelTop, House]
 const positions = [[81,79],[65,63],[50,77],[16,79],[29,64],[39,48],[31,26],[81,42]]
@@ -54,7 +54,7 @@ function Countdown() {
   }, [])
   const seconds = Math.ceil(remaining / 1000)
   const values = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]
-  return <div className="countdown" aria-label="Hitung mundur menuju Hari Ibu">{['Hari','Jam','Menit','Detik'].map((label,i) =>
+  return <div className="countdown" aria-label="Hitung mundur menuju Hari Bunda">{['Hari','Jam','Menit','Detik'].map((label,i) =>
     <div key={label}><strong>{String(values[i]).padStart(2,'0')}</strong><span>{label}</span></div>)}</div>
 }
 
@@ -247,13 +247,13 @@ function App() {
     showOpening ? <main className={'gate opening ' + (entering ? 'opening-door' : '')}>
       <div className="gate-copy"><span className="eyebrow"><House size={16}/> Selamat datang di rumah</span>
         <div className="opening-lines">{data.opening.slice(0,4).map((line,i) => <motion.p key={line} initial={{opacity:0}} animate={{opacity:1}} transition={{delay:reduced ? 0 : i*.24}}>{line}</motion.p>)}</div>
-        <h1>Aku pulang, Bu.</h1><div className="actions"><button disabled={entering} onClick={() => enter(false)}><DoorOpen/>Ketuk pintunya</button><button className="quiet" disabled={entering} onClick={() => enter(true)}>Lewati pembuka</button></div>
+        <h1>Aku pulang, Bunda.</h1><div className="actions"><button disabled={entering} onClick={() => enter(false)}><DoorOpen/>Ketuk pintunya</button><button className="quiet" disabled={entering} onClick={() => enter(true)}>Lewati pembuka</button></div>
       </div><div className="door-scene"><Art kind="door" src={data.images.door}/></div>
     </main> :
     <>
       <a className="skip-link" href="#isi">Langsung ke isi</a>
       <header className="site-header"><div className="header-inner">
-        <a className="brand" href={'#'+(navItems[0]?.[0] ?? 'isi')}><span><House size={17}/></span>Rumah Ibu</a>
+        <a className="brand" href={'#'+(navItems[0]?.[0] ?? 'isi')}><span><House size={17}/></span>Rumah Bunda</a>
         <button className="menu-button quiet" aria-expanded={menu} onClick={() => setMenu(!menu)}>{menu ? <X/> : <Menu/>}Menu</button>
         <nav aria-label="Navigasi utama" className={menu ? 'is-open' : ''}>{navItems.map(([id,label]) =>
           <a key={id} href={'#'+id} aria-current={activeNav === id ? 'location' : undefined} onClick={() => setMenu(false)}>{label}</a>)}</nav>
@@ -268,7 +268,7 @@ function App() {
         {!data.hidden.includes('beranda') && <section id="beranda" className="hero">
           <div className="hero-photo" style={{backgroundImage: customHero && !heroFailed ? 'url("' + customHero + '"), url(/images/home/serambi.webp)' : undefined}}/>
           {customHero && <img hidden src={customHero} alt="" onError={() => setHeroFailed(true)}/>}
-          <div className="hero-content"><span className="eyebrow"><span/>{dateLabel} &nbsp;·&nbsp; Selamat Hari Ibu</span>
+          <div className="hero-content"><span className="eyebrow"><span/>{dateLabel} &nbsp;·&nbsp; Selamat Hari Bunda</span>
             <h1>{data.title === 'Rumah yang Selalu Kurindukan' ? <>Rumah yang Selalu <em>Kurindukan</em></> : data.title}</h1>
             <p>{data.heroQuote}</p>{firstChapter && <a className="button hero-button" href={'#'+firstChapter}><ArrowDown size={17}/>Yuk, masuk lebih jauh</a>}
           </div>
@@ -281,7 +281,7 @@ function App() {
           <button className="art-button" aria-expanded={tea} onClick={() => { setTea(!tea); if (!tea) sound(data.audio.morning, morning) }}><Art kind="teacup" src={data.images.tea || '/images/food/teh-pagi.webp'}/><span><Coffee size={17}/>Sentuh gelas tehnya</span></button>
           <div><Paragraphs values={data.chapters.kehangatan.paragraphs}/>{tea && <p className="note hand" role="status">{data.teaMessage}</p>}</div>
         </Chapter>
-        <Chapter id="masakan" eyebrow="Masakan Ibu" className="split meal-chapter">
+        <Chapter id="masakan" eyebrow="Masakan Bunda" className="split meal-chapter">
           <Art kind="dining-table" src={data.images.kitchen}/>
           <div><Paragraphs values={data.chapters.masakan.paragraphs}/><blockquote>{data.mealQuote}</blockquote><p className="hand meal-note">{data.supportingQuotes[0]}</p></div>
           <div className="comparison"><div className="actions" aria-label="Bandingkan keseharian">
@@ -300,10 +300,10 @@ function App() {
         </Chapter>
         <Chapter id="kamus" eyebrow="Kamus bahasa sayang">
           <p className="section-description">{data.notes.dictionary}</p>
-          <div className="dictionary">{data.dictionary.map((item,i) => <details className="paper-card" key={item.title}><summary><small>{['Yang Ibu katakan','Yang Ibu lakukan','Yang Ibu lakukan','Yang aku lihat'][i]}</small><strong>{item.title}</strong><span>Singkap maknanya <ArrowDown size={15}/></span></summary><p>{item.text}</p></details>)}</div>
+          <div className="dictionary">{data.dictionary.map((item,i) => <details className="paper-card" key={item.title}><summary><small>{['Yang Bunda katakan','Yang Bunda lakukan','Yang Bunda lakukan','Yang aku lihat'][i]}</small><strong>{item.title}</strong><span>Singkap maknanya <ArrowDown size={15}/></span></summary><p>{item.text}</p></details>)}</div>
           <blockquote>{data.dictionaryNote}</blockquote>
         </Chapter>
-        <Chapter id="resep" eyebrow="Buku resep Ibu"><p className="section-description">{data.notes.recipe}</p><RecipeBook/></Chapter>
+        <Chapter id="resep" eyebrow="Buku resep Bunda"><p className="section-description">{data.notes.recipe}</p><RecipeBook/></Chapter>
         <Chapter id="mengaji" eyebrow="Ayat-ayat kebaikan" className="split quran-chapter">
           <Art kind="quran" src={data.images.quran}/><div><Paragraphs values={data.chapters.mengaji.paragraphs}/><blockquote>{data.quranPrayer[0]}</blockquote><p className="hand">{data.quranPrayer[1]}</p></div>
         </Chapter>
@@ -317,7 +317,7 @@ function App() {
           }}><summary><Mail size={23}/><strong>{item.title}</strong><span>Buka surat <ArrowDown size={15}/></span></summary><Paragraphs values={item.text.split('\n')}/></details>)}</div>
           {read.length === data.smallLetters.length && <p className="hand centered" role="status">{data.notes.lettersDone}</p>}
         </Chapter>
-        <Chapter id="doa" eyebrow="Sebuket doa untuk Ibu"><p className="section-description">{data.notes.garden}</p>
+        <Chapter id="doa" eyebrow="Sebuket doa untuk Bunda"><p className="section-description">{data.notes.garden}</p>
           <div className="garden">{data.prayers.map((item,i) => <button key={item.title} aria-pressed={picked.includes(i)} onClick={() => pick(i)}>{!picked.includes(i) ? <motion.span layoutId={'flower-'+i}><Flower index={i}/></motion.span> : <span className="picked-mark"><Flower2/></span>}<span>{item.title}</span></button>)}</div>
           <p className="progress" role="status">{picked.length} dari {data.prayers.length} bunga telah dipetik.</p>
           {activePrayer !== null && <div className="note" role="status"><h3>{data.prayers[activePrayer].title}</h3><p>{data.prayers[activePrayer].text}</p></div>}
@@ -326,8 +326,8 @@ function App() {
           <div className="actions centered"><button disabled={!picked.length} onClick={() => download(() => saveImage('buket',picked))}>Simpan buket doa</button></div>
         </Chapter>
         <Chapter id="surat" eyebrow="Dari anak perempuanmu">
-          <div className={'envelope-wrap ' + (letter ? 'unfolded' : '')}><Art kind="envelope"/><div><p className="hand">Untuk {data.motherName || 'Ibu'},<br/>Dari anak perempuanmu yang jarang bilang sayang.</p>
-            <button aria-expanded={letter} aria-controls="isi-surat" onClick={letter ? () => setLetter(false) : openLetter}><Mail/>{letter ? 'Tutup surat' : 'Buka suratnya, Bu.'}</button></div></div>
+          <div className={'envelope-wrap ' + (letter ? 'unfolded' : '')}><Art kind="envelope"/><div><p className="hand">Untuk {data.motherName || 'Bunda'},<br/>Dari anak perempuanmu yang jarang bilang sayang.</p>
+            <button aria-expanded={letter} aria-controls="isi-surat" onClick={letter ? () => setLetter(false) : openLetter}><Mail/>{letter ? 'Tutup surat' : 'Buka suratnya, Bunda.'}</button></div></div>
           <AnimatePresence>{letter && <motion.article id="isi-surat" className="letter-paper" initial={{opacity:0,y:-18,scaleY:.95}} animate={{opacity:1,y:0,scaleY:1}} exit={{opacity:0}}>
             <p className="eyebrow">{dateLabel}</p><Paragraphs values={data.letter.map((p,i) => !i && data.motherName ? 'Untuk ' + data.motherName + ' tersayang,' : p)}/>
             {data.daughterName && <p className="hand">{data.daughterName}</p>}
@@ -337,7 +337,7 @@ function App() {
         </Chapter>
         {video && <Chapter id="video" eyebrow="Satu hal lagi"><Paragraphs values={data.chapters.video.paragraphs}/><MediaControls kind="video" src={data.video} onPlaying={setVideoPlaying}/></Chapter>}
         {!data.hidden.includes('penutup') && <motion.section id="penutup" className="ending" initial="rest" whileInView="show" viewport={{once:true,amount:.23}}>
-          <div className="ending-photo">{data.images.ending && <OptionalPhoto photo={{src:data.images.ending,alt:'Foto penutup Hari Ibu',caption:''}}/>}</div>
+          <div className="ending-photo">{data.images.ending && <OptionalPhoto photo={{src:data.images.ending,alt:'Foto penutup Hari Bunda',caption:''}}/>}</div>
           <div className="ending-copy"><motion.div className="prose-copy" variants={{ show: { transition: { staggerChildren: reduced ? 0 : .16 } } }}>{data.chapters.penutup.paragraphs.map(line => <motion.p key={line} variants={{ rest: {opacity:.65}, show: {opacity:1} }}>{line}</motion.p>)}</motion.div><h2>{data.chapters.penutup.title}.</h2><p className="eyebrow">{dateLabel}</p>
             <div className="ending-quote">{data.endingLines.map(line => <p key={line}>{line}</p>)}</div>
             <p>{data.finalNote}</p><p>{data.endingPrayer[0]}</p><p className="hand">{data.supportingQuotes[4]}</p><p className="hand">{data.endingPrayer[1]}</p>
@@ -346,7 +346,7 @@ function App() {
           </div>
         </motion.section>}
       </main>
-      <footer><span><House size={16}/> Rumah Ibu</span><button className="quiet" onClick={reset}><RotateCcw/>Mulai dari awal</button></footer>
+      <footer><span><House size={16}/> Rumah Bunda</span><button className="quiet" onClick={reset}><RotateCcw/>Mulai dari awal</button></footer>
       {exportError && <div className="toast" role="alert">{exportError}<button className="quiet" aria-label="Tutup pesan" onClick={() => setExportError('')}><X/></button></div>}
     </>}
   </MotionConfig>
